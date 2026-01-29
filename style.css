@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f2f2f2;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  background: #ffffff;
+  padding: 30px;
+}
+
+
+.header {
+  display: flex;
+  align-items: center;
+  background: #3b82f6;
+  padding: 20px;
+  color: white;
+}
+
+.header img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 4px solid white;
+  margin-right: 20px;
+}
+
+.header-text h1 {
+  font-size: 26px;
+}
+
+.header-text p {
+  margin: 6px 0;
+}
+
+.buttons {
+  margin-top: 10px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: white;
+  color: #3b82f6;
+  font-size: 14px;
+  margin-right: 10px;
+}
+
+.btn.green {
+  background: #22c55e;
+  color: white;
+}
+
+/* Sections */
+section {
+  margin-top: 30px;
+}
+
+section h2 {
+  border-bottom: 2px solid #3b82f6;
+  padding-bottom: 6px;
+  margin-bottom: 15px;
+}
+
+/* About */
+.about {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.about ul {
+  list-style: none;
+}
+
+.about li {
+  margin-bottom: 6px;
+}
+
+/* Skills */
+.skill {
+  margin-bottom: 12px;
+}
+
+.skill span {
+  font-size: 14px;
+}
+
+.bar {
+  width: 100%;
+  height: 8px;
+  background: #ddd;
+  border-radius: 5px;
+  margin-top: 5px;
+}
+
+.bar .fill {
+  height: 100%;
+  background: #3b82f6;
+  border-radius: 5px;
+}
+
+.bar.green .fill {
+  background: #22c55e;
+}
+
+
+.box {
+  border-left: 4px solid #3b82f6;
+  padding-left: 15px;
+  margin-bottom: 20px;
+}
+
+.box h3 {
+  font-size: 16px;
+}
+
+.box small {
+  color: gray;
+}
+
+.box p {
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+
+
+@media (max-width: 768px) {
+
+  .header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header img {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+
+  .about {
+    flex-direction: column;
+  }
+
+  .container {
+    padding: 20px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  body {
+    padding: 10px;
+  }
+
+  .header-text h1 {
+    font-size: 22px;
+  }
+
+  section h2 {
+    font-size: 18px;
+  }
+
+  .btn {
+    display: block;
+    margin: 8px auto;
+    width: fit-content;
+  }
+
+}
